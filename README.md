@@ -1,5 +1,9 @@
 <div align="center">
 
+# ⚠️ [Now available directly on Namida](https://github.com/namidaco/namida) ⚠️
+
+<div align="center">
+
 # Namida-AppImage 🐧
 
 [![GitHub Downloads](https://img.shields.io/github/downloads/pkgforge-dev/Namida-AppImage/total?logo=github&label=GitHub%20Downloads)](https://github.com/pkgforge-dev/Namida-AppImage/releases/latest)
